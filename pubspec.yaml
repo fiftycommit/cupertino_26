@@ -1,0 +1,17 @@
+name: cupertino_26
+description: iOS 26-style Cupertino widgets for Flutter — SegmentedControl, Slider, and Switch — that work on all platforms.
+version: 0.0.1
+homepage: https://github.com/your-username/cupertino_26
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
